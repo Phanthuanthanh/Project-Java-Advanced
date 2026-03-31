@@ -14,3 +14,16 @@
 [2026-03-31T09:27:09.336375300] Lỗi lưu thông báo cho user 2: Tạo thông báo thất bại
 [2026-03-31T09:40:03.849424] Nhân viên 2 tạo booking mới: 8 (PENDING)
 [2026-03-31T09:40:03.867956400] Gửi thông báo đến user 2: Booking #8 đã được tạo và đang chờ duyệt.
+[2026-03-31T15:42:24.910427400] Nhân viên 2 tạo booking mới: 9 (PENDING)
+[2026-03-31T15:42:24.948830100] Gửi thông báo đến user 2: Booking #9 đã được tạo và đang chờ duyệt.
+[2026-03-31T15:43:37.271295500] Booking 9 đã được duyệt và gán cho support 4
+[2026-03-31T15:43:37.290542200] Gửi thông báo đến user 2: Booking #9 đã được duyệt.
+[2026-03-31T15:43:37.318664800] Gửi thông báo đến user 4: Bạn được phân công chuẩn bị booking #9.
+[2026-03-31T15:47:10.083632700] Nhân viên 2 tạo booking mới: 10 (PENDING)
+[2026-03-31T15:47:10.099415300] Gửi thông báo đến user 2: Booking #10 đã được tạo và đang chờ duyệt.
+[2026-03-31T16:03:15.519199700] Support 4 cập nhật booking 9 -> MISSING_EQUIPMENT
+[2026-03-31T16:03:15.541166200] Gửi thông báo đến user 2: Booking #9 đã cập nhật trạng thái chuẩn bị: MISSING_EQUIPMENT.
+[2026-03-31T16:04:31.644585500] Support 4 cập nhật booking 9 -> READY
+[2026-03-31T16:04:31.662460500] Gửi thông báo đến user 2: Booking #9 đã cập nhật trạng thái chuẩn bị: READY.
+[2026-03-31T16:52:34.082219500] Nhân viên 2 tạo booking mới: 11 (PENDING)
+[2026-03-31T16:52:34.120473500] Gửi thông báo đến user 2: Booking #11 đã được tạo và đang chờ duyệt.

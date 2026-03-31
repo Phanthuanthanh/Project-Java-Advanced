@@ -79,37 +79,54 @@ public class AdminMenu {
 
     // Menu con cho tính năng báo cáo chi phí và phân tích sử dụng phòng.
     private void showReportingMenu() {
+        YearMonth currentPeriod = reportingService.parseYearMonth(helper.promptNonBlank("Nhập tháng/năm (MM/yyyy)"));
         while (true) {
-            YearMonth ym = reportingService.parseYearMonth(helper.promptNonBlank("Nhập tháng/năm (MM/yyyy)"));
-            System.out.println("1. Báo cáo chi phí theo phòng ban");
-            System.out.println("2. Chi tiết chi phí theo booking");
-            System.out.println("3. Phân tích sử dụng theo giờ");
-            System.out.println("4. Phân tích sử dụng theo ngày");
-            System.out.println("5. Phân tích theo phòng (nhiều nhất/ít nhất)");
+            printReportingOptions();
             int action = helper.promptIntInRange("Chọn", 1, 5);
-
-            if (action == 1) {
-                printDepartmentCostReport(ym);
-            } else if (action == 2) {
-                printBookingCostDetails(ym);
-            } else if (action == 3) {
-                printUsageByHour(ym);
-            } else if (action == 4) {
-                printUsageByDay(ym);
-            } else {
-                printUsageByRoom(ym);
-            }
-
+            dispatchReport(currentPeriod, action);
             if (!askContinueReporting()) {
                 return;
             }
+            if (askChangeReportingPeriod()) {
+                currentPeriod = reportingService.parseYearMonth(helper.promptNonBlank("Nhập tháng/năm (MM/yyyy)"));
+            }
             System.out.println();
+        }
+    }
+
+    private void printReportingOptions() {
+        System.out.println("1. Báo cáo chi phí theo phòng ban");
+        System.out.println("2. Chi tiết chi phí theo booking");
+        System.out.println("3. Phân tích sử dụng theo giờ");
+        System.out.println("4. Phân tích sử dụng theo ngày");
+        System.out.println("5. Phân tích theo phòng (nhiều nhất/ít nhất)");
+    }
+
+    private void dispatchReport(YearMonth ym, int action) {
+        if (action == 1) {
+            printDepartmentCostReport(ym);
+        } else if (action == 2) {
+            printBookingCostDetails(ym);
+        } else if (action == 3) {
+            printUsageByHour(ym);
+        } else if (action == 4) {
+            printUsageByDay(ym);
+        } else {
+            printUsageByRoom(ym);
         }
     }
 
     // Hỏi người dùng có muốn xem tiếp báo cáo khác không.
     private boolean askContinueReporting() {
         System.out.println("Bạn có muốn xem báo cáo khác không?");
+        System.out.println("1. Có | 0. Không");
+        int choice = helper.promptIntInRange("Chọn", 0, 1);
+        return choice == 1;
+    }
+
+    // Hỏi người dùng có muốn đổi tháng/năm báo cáo không?
+    private boolean askChangeReportingPeriod() {
+        System.out.println("Bạn có muốn đổi tháng/năm báo cáo không?");
         System.out.println("1. Có | 0. Không");
         int choice = helper.promptIntInRange("Chọn", 0, 1);
         return choice == 1;
