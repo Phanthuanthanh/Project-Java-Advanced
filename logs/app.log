@@ -1,0 +1,16 @@
+[2026-03-31T08:07:37.852503500] Đã tạo tài khoản SUPPORT mới: dat
+[2026-03-31T08:16:02.948498300] Đã tạo tài khoản SUPPORT mới: support01
+[2026-03-31T08:21:15.457066500] Nhân viên 5 tạo booking mới: 1 (PENDING)
+[2026-03-31T08:26:59.332963200] Nhân viên 5 tạo booking mới: 2 (PENDING)
+[2026-03-31T08:37:41.318978400] Nhân viên 5 tạo booking mới: 3 (PENDING)
+[2026-03-31T08:37:41.744406600] Lỗi lưu thông báo cho user 5: Tạo thông báo thất bại
+[2026-03-31T09:02:13.653072700] Nhân viên 2 tạo booking mới: 4 (PENDING)
+[2026-03-31T09:02:14.139063300] Lỗi lưu thông báo cho user 2: Tạo thông báo thất bại
+[2026-03-31T09:13:06.121995800] Nhân viên 2 tạo booking mới: 5 (PENDING)
+[2026-03-31T09:13:06.638209900] Lỗi lưu thông báo cho user 2: Tạo thông báo thất bại
+[2026-03-31T09:18:10.631447600] Nhân viên 2 tạo booking mới: 6 (PENDING)
+[2026-03-31T09:18:11.119250] Lỗi lưu thông báo cho user 2: Tạo thông báo thất bại
+[2026-03-31T09:27:08.956397300] Nhân viên 2 tạo booking mới: 7 (PENDING)
+[2026-03-31T09:27:09.336375300] Lỗi lưu thông báo cho user 2: Tạo thông báo thất bại
+[2026-03-31T09:40:03.849424] Nhân viên 2 tạo booking mới: 8 (PENDING)
+[2026-03-31T09:40:03.867956400] Gửi thông báo đến user 2: Booking #8 đã được tạo và đang chờ duyệt.
