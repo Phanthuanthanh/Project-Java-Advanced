@@ -128,7 +128,7 @@ public class AdminService {
     }
 
     // Duyệt booking và gán support phụ trách.
-    public void approveBooking(int bookingId, int supportStaffId, String note) {
+    public void approveBooking(int bookingId, int supportStaffId, String note, int adminUserId) {
         Booking booking = bookingDao.findById(bookingId)
                 .orElseThrow(() -> new AppException("Không tìm thấy booking"));
         if (booking.getStatus() != BookingStatus.PENDING) {
@@ -151,16 +151,18 @@ public class AdminService {
         NotificationLogger.log("Booking " + bookingId + " đã được duyệt và gán cho support " + supportStaffId);
         notificationService.pushToUser(booking.getEmployeeId(), "Booking #" + bookingId + " đã được duyệt.");
         notificationService.pushToUser(supportStaffId, "Bạn được phân công chuẩn bị booking #" + bookingId + ".");
+        notificationService.pushToUser(adminUserId, "Bạn đã duyệt booking #" + bookingId + " và phân công support #" + supportStaffId + ".");
     }
 
     // Từ chối booking PENDING.
-    public void rejectBooking(int bookingId, String note) {
+    public void rejectBooking(int bookingId, String note, int adminUserId) {
         Booking booking = bookingDao.findById(bookingId)
                 .orElseThrow(() -> new AppException("Không tìm thấy booking"));
 
         bookingDao.updateApproval(bookingId, BookingStatus.REJECTED, null, note);
         NotificationLogger.log("Booking " + bookingId + " đã bị từ chối");
         notificationService.pushToUser(booking.getEmployeeId(), "Booking #" + bookingId + " đã bị từ chối.");
+        notificationService.pushToUser(adminUserId, "Bạn đã từ chối booking #" + bookingId + ".");
     }
 
     // Tạo tài khoản SUPPORT hoặc ADMIN.

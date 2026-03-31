@@ -27,3 +27,12 @@
 [2026-03-31T16:04:31.662460500] Gửi thông báo đến user 2: Booking #9 đã cập nhật trạng thái chuẩn bị: READY.
 [2026-03-31T16:52:34.082219500] Nhân viên 2 tạo booking mới: 11 (PENDING)
 [2026-03-31T16:52:34.120473500] Gửi thông báo đến user 2: Booking #11 đã được tạo và đang chờ duyệt.
+[2026-04-01T01:44:59.574749300] Booking 8 đã bị từ chối
+[2026-04-01T01:44:59.651316100] Gửi thông báo đến user 2: Booking #8 đã bị từ chối.
+[2026-04-01T02:23:03.816551800] Booking 10 đã được duyệt và gán cho support 3
+[2026-04-01T02:23:03.835414] Gửi thông báo đến user 2: Booking #10 đã được duyệt.
+[2026-04-01T02:23:03.850705900] Gửi thông báo đến user 3: Bạn được phân công chuẩn bị booking #10.
+[2026-04-01T02:28:07.883424700] Booking 4 đã được duyệt và gán cho support 3
+[2026-04-01T02:28:07.926973] Gửi thông báo đến user 2: Booking #4 đã được duyệt.
+[2026-04-01T02:28:07.945635800] Gửi thông báo đến user 3: Bạn được phân công chuẩn bị booking #4.
+[2026-04-01T02:28:07.963942800] Gửi thông báo đến user 1: Bạn đã duyệt booking #4 và phân công support #3.

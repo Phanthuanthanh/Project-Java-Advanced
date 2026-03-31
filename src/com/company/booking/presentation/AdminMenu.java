@@ -383,10 +383,10 @@ public class AdminMenu {
                 System.out.printf("%-5d %-24s %-24s%n", user.getId(), user.getFullName(), user.getDepartment());
             }
             int supportId = helper.promptInt("Nhập mã nhân viên hỗ trợ");
-            adminService.approveBooking(bookingId, supportId, note);
+            adminService.approveBooking(bookingId, supportId, note, adminUserId);
             System.out.println("Duyệt booking thành công");
         } else if (action == 2) {
-            adminService.rejectBooking(bookingId, note);
+            adminService.rejectBooking(bookingId, note, adminUserId);
             System.out.println("Từ chối booking thành công");
         }
     }
